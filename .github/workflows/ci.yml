@@ -33,3 +33,5 @@ jobs:
           cache-dependency-path: webapp/package-lock.json
       - run: npm ci
       - run: npm run build
+      - run: STATIC_EXPORT=1 npm run build
+      - run: test -s out/index.html && test -s out/privacy.html && test -s out/support.html
