@@ -1,3 +1,14 @@
+const title = 'MindLink privacy policy'
+const description = 'How MindLink handles player names and answers during a game and when the game ends.'
+
+export const metadata = {
+  title,
+  description,
+  alternates: { canonical: '/privacy' },
+  openGraph: { title, description, url: '/privacy', type: 'website' },
+  twitter: { card: 'summary', title, description },
+}
+
 export default function Privacy() {
   return (
     <>
