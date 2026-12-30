@@ -6,8 +6,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'MindLink',
-  description: 'A party game where everyone answers the same prompt and tries to think alike.',
+  metadataBase: new URL('https://mindlink.aprameyakannan.com'),
+  icons: { icon: '/icon.svg' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
